@@ -17,7 +17,7 @@ def deal_cards():
 def calculate_score(cards):
     if sum(cards) == 21 and len(cards) == 2:
         return 0
-    if sum(cards) >= 21 and 11 in cards:
+    if sum(cards) > 21 and 11 in cards:
         cards.remove(11)
         cards.append(1)
     return sum(cards)
